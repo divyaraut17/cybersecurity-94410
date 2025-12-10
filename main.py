@@ -1,4 +1,6 @@
 import Arithmetic
+import geometry as geo
+from geometry import cal_rec_peri
 
 print("Hello world!!")
 
